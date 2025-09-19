@@ -1,0 +1,210 @@
+<!--
+Arquivo: landing_enem2025.html
+Instruções de uso:
+1) Abra este arquivo em um editor de texto e substitua os placeholders (CHECKOUT_LINK, IMAGE_COVER.jpg) pelos seus links reais.
+2) Para hospedar grátis: faça upload no GitHub Pages (crie repositório, adicione este arquivo como index.html e ative Pages) ou use Netlify (arraste o arquivo para deploy). 
+3) As imagens estão com nomes placeholders; substitua por imagens próprias na mesma pasta ou por links externos.
+
+Características:
+- Página única responsiva
+- Seções: Hero (com CTA), O que você vai receber, Módulos, Planos, Depoimentos, FAQ, Rodapé
+- Botão de compra abre o link do checkout da Kiwify (cole seu link onde indicado)
+-->
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Rumo à Aprovação — ENEM 2025</title>
+  <meta name="description" content="Curso online completo para ENEM 2025: videoaulas, PDFs, simulados e correção de redação.">
+  <link rel="icon" href="favicon.ico">
+  <style>
+    :root{--accent:#2563eb;--accent-2:#06b6d4;--bg:#f5f7fb;--card:#ffffff;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial; margin:0; background:var(--bg); color:#0f172a}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo img{height:44px}
+    nav a{margin-left:16px;color:var(--muted);text-decoration:none}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;padding:28px 0}
+    .hero-card{background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.95));padding:32px;border-radius:12px;box-shadow:0 6px 24px rgba(16,24,40,0.06)}
+    .kicker{display:inline-block;background:var(--accent);color:#fff;padding:6px 10px;border-radius:8px;font-weight:600;font-size:13px}
+    h1{font-size:44px;margin:14px 0 8px;line-height:1.05}
+    p.lead{color:var(--muted);font-size:16px;margin:0 0 18px}
+    .cta{display:flex;gap:12px}
+    .btn{background:var(--accent);color:#fff;padding:12px 18px;border-radius:10px;border:0;font-weight:700;cursor:pointer;text-decoration:none}
+    .btn.ghost{background:transparent;color:var(--accent);border:2px solid var(--accent)}
+    .badge{font-weight:700;color:#fff;background:#f59e0b;padding:8px 10px;border-radius:8px}
+
+    /* Card visual */
+    .visual{display:flex;justify-content:center}
+    .cover{width:100%;max-width:420px;border-radius:12px;overflow:hidden;box-shadow:0 8px 30px rgba(2,6,23,0.12)}
+    .cover img{display:block;width:100%;height:auto}
+
+    /* Sections */
+    section{padding:40px 0}
+    .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.04)}
+    h3{margin:0 0 8px}
+    ul{margin:8px 0 0;padding-left:18px;color:var(--muted)}
+
+    /* Pricing */
+    .pricing{display:flex;gap:18px;align-items:stretch}
+    .price{flex:1;padding:22px;border-radius:12px;background:linear-gradient(180deg,#fff,#f8fbff);border:1px solid rgba(2,6,23,0.04)}
+    .price h4{margin:0 0 6px}
+    .price .amount{font-size:28px;font-weight:800;margin:10px 0}
+
+    footer{padding:24px 0;color:var(--muted);font-size:14px;border-top:1px solid rgba(2,6,23,0.04)}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .grid-3{grid-template-columns:1fr}
+      .pricing{flex-direction:column}
+      h1{font-size:32px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <img src="IMAGE_LOGO.png" alt="Logo"/>
+        <div>
+          <div style="font-weight:800">Rumo à Aprovação</div>
+          <div style="font-size:12px;color:var(--muted)">ENEM 2025</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#modulos">Módulos</a>
+        <a href="#precos">Preços</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <span class="kicker">Curso Online</span>
+          <h1>Rumo à Aprovação — <span style="color:#f59e0b">ENEM 2025</span></h1>
+          <p class="lead">Curso completo com videoaulas, PDFs de apoio, simulados mensais e correção de redação. Cronograma de 24 semanas para organizar seus estudos até a prova.</p>
+
+          <div style="display:flex;gap:12px;align-items:center;margin-bottom:12px">
+            <a class="btn" id="buyBtn" href="CHECKOUT_LINK" target="_blank">Quero me inscrever</a>
+            <a class="btn ghost" href="#precos">Ver planos</a>
+            <span class="badge">Lançamento</span>
+          </div>
+
+          <div style="display:flex;gap:14px;align-items:center">
+            <div style="font-size:13px;color:var(--muted)">Garantia de 7 dias</div>
+            <div style="font-size:13px;color:var(--muted)">Suporte no Telegram</div>
+          </div>
+        </div>
+
+        <div class="visual">
+          <div class="cover">
+            <img src="A_promotional_digital_graphic_design_advertisement.png" alt="Capa do curso - ENEM 2025">
+          </div>
+        </div>
+      </section>
+
+      <section id="como-funciona">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:20px">
+          <div style="flex:1">
+            <h2>Como funciona</h2>
+            <p style="color:var(--muted);max-width:680px">Assista videoaulas no seu tempo, baixe os PDFs de cada módulo, faça os simulados e envie redações para correção (no plano premium). Acesso via área do aluno após compra.</p>
+          </div>
+          <div style="width:320px">
+            <div class="card">
+              <h3>O que está incluso</h3>
+              <ul>
+                <li>24 semanas de conteúdo estruturado</li>
+                <li>Vídeo-aulas curtas (15–30 min)</li>
+                <li>Pdfs por módulo e slides</li>
+                <li>Simulados e correções comentadas</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="modulos">
+        <h2>Módulos do curso</h2>
+        <div class="grid-3" style="margin-top:14px">
+          <div class="card">
+            <h3>1. Linguagens</h3>
+            <p class="muted">Interpretação de textos, gramática e redação.</p>
+          </div>
+          <div class="card">
+            <h3>2. Ciências Humanas</h3>
+            <p class="muted">História, Geografia, Filosofia e Sociologia.</p>
+          </div>
+          <div class="card">
+            <h3>3. Ciências da Natureza</h3>
+            <p class="muted">Biologia, Química e Física com exercícios comentados.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="precos">
+        <h2>Planos</h2>
+        <div class="pricing" style="margin-top:18px">
+          <div class="price">
+            <h4>Básico</h4>
+            <div class="amount">R$ 97</div>
+            <div>Vídeo-aulas + PDFs + simulados</div>
+            <div style="margin-top:14px"><a class="btn" href="CHECKOUT_LINK" target="_blank">Comprar — R$97</a></div>
+          </div>
+
+          <div class="price">
+            <h4>Premium</h4>
+            <div class="amount">R$ 197</div>
+            <div>Tudo do Básico + 2 correções de redação e plantões ao vivo</div>
+            <div style="margin-top:14px"><a class="btn" href="CHECKOUT_LINK" target="_blank">Comprar — R$197</a></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="depoimentos">
+        <h2>Depoimentos</h2>
+        <div class="grid-3" style="margin-top:14px">
+          <div class="card">"Material objetivo e didático — já melhorei muito minha redação."<br><strong>- Aluna A</strong></div>
+          <div class="card">"Os simulados ajudaram a aprender a controlar o tempo."<br><strong>- Aluno B</strong></div>
+          <div class="card">"Ótimo custo-benefício para estudar até a prova."<br><strong>- Aluna C</strong></div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <h2>FAQ</h2>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px">
+          <div class="card"><strong>Como eu acesso o curso?</strong><p style="color:var(--muted)">Ao comprar na Kiwify você recebe um email com link de acesso à área do aluno.</p></div>
+          <div class="card"><strong>Até quando tenho acesso?</strong><p style="color:var(--muted)">Escolha entre acesso até a data da prova ou vitalício (configuração no produto).</p></div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+        <div>
+          <strong>Rumo à Aprovação</strong> — ENEM 2025<br>
+          <span style="color:var(--muted)">Suporte: seuemail@exemplo.com</span>
+        </div>
+        <div style="text-align:right;color:var(--muted)">© 2025 Rumo à Aprovação. Todos os direitos reservados.</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Troque CHECKOUT_LINK pelo link do seu produto na Kiwify.
+    document.querySelectorAll('a[href="CHECKOUT_LINK"]').forEach(el=>el.href = 'https://www.kiwify.com.br/checkout/SEU_LINK_AQUI');
+
+    // Sugestão: você pode adicionar integração com analytics ou pixel aqui.
+  </script>
+</body>
+</html>
